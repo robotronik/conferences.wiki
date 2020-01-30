@@ -66,12 +66,14 @@ Puis aller sur l'interface de CNCjs à l’adresse:
 
 ## L'interface de contrôle
 
+
+
 ### Déplacement de la broche
 
 ### Contrôle de la rotation de la broche
 
 La Broche est alimentés directement par le secteur et son alimentation est commandés par l'arduino via un relais.
-Les seules commandes permttant de le controler sont la mise en rotation et l'arret.
+Les seules commandes permettant de le contrôler sont la mise en rotation et l’arrêt.
 
 [[CNCjs_Broche.png|Interface de commande moteur]]
 
@@ -80,10 +82,15 @@ Pour régler la vitesse il utiliser la molette sur la broche.
 | Vitesse | rpm   |
 |---------|-------|
 | 1       | 10000 |
-| 2       | 12000 |
+| 2       | 12600 |
 | 3       | 17000 |
+| 4       | 21000 |
+| 5       | 25600 |
+| 6       | 29000 |
 
 ### Macros
+
+Il est possible de créer des macros afinc d'exécuter une suite d'instructions en un clic avec les macros.
 
 ## Initialisation
 
@@ -102,14 +109,14 @@ Si il y a un changement d'outils il faut refaire le zero de la position.
 ## Correction de défaut de planéité pour les gravures
 
 Pour faire de la gravure, il est aussi possible d'appliquer une correction de niveau.
-Il faut connecter le fil avec l'étiquette PCB à la pièce et se connecter en ssh à la raspberry afin de lancer un utilitaire.
+Il faut connecter le fil avec l'étiquette PCB à la pièce à usiner et se connecter en ssh à la raspberry afin de lancer un utilitaire.
 ```
 pi@v1pi:~ $ cd cncjs-kt-ext/
 pi@v1pi:~/cncjs-kt-ext $ npm start
 
 ```
 
-Il faut aller dans le dossier <hkljljlkjlk> et exécuter la commande ```npm start```
 Après cela on vas pouvoir exécuter la macro Autolevel qui vas utiliser la broche comme sonde sur la pièce.
 
 La sonde utilise le fait que la broche soit reliés à la terre. Quand la broche vas se retrouver en contact avec la pièce on vas fermer un circuits reliés à l'arduino via un optocoupleur.
+Il faut donc être sure de la connection entre le fil et la pièce.
