@@ -74,6 +74,7 @@ http://"IP raspberry":5080/#/workspace
 1ddfqdf
 
 ![](CNCjs_Broche.png)
+[[CNCjs_Broche.png]]
 ### Macros
 
 ## Initialisation
