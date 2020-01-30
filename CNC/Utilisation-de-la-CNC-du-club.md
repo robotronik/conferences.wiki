@@ -69,7 +69,11 @@ http://"IP raspberry":5080/#/workspace
 ### Déplacement de la broche
 
 ### Contrôle de la vitesse
-![](CNC/CNCjs_Broche.png)
+![](/CNC/CNCjs_Broche.png)
+
+1ddfqdf
+
+![](CNCjs_Broche.png)
 ### Macros
 
 ## Initialisation
