@@ -8,8 +8,7 @@ Ce tutoriel à pour but d'expliquer comment utiliser la machine outils à comman
 Avant de commencer à utiliser la CNC, il faut avoir connaissance des règles de sécurité à respecter.
  * Utiliser des protections auditives car l'usinage de métal est très bruyant
  * Porter des lunettes de protection
- *
-Se tenir prêt à arrêter le bordel avec le bouton d’arrêt d'urgence, surtout au début mais ne pas de tenir en face de la CNC au cas ou la pièce se décolle et s'envole
+ * Se tenir prêt appuyer sur le bouton d’arrêt d'urgence, surtout au début. Mais, ne pas de tenir en face de la CNC au cas ou la pièce se décolle et s'envole
 
 ## Mise en marche
 
