@@ -61,20 +61,28 @@ Il faut se connecter au réseau WIFI :
 
 Puis aller sur l'interface de CNCjs à l’adresse:
 
-http://"IP raspberry":5080/#/workspace
+`http://"IP raspberry":5080/#/workspace`
 
 
 ## L'interface de contrôle
 
 ### Déplacement de la broche
 
-### Contrôle de la vitesse
-![](/CNC/CNCjs_Broche.png)
+### Contrôle de la rotation de la broche
 
-1ddfqdf
+La Broche est alimentés directement par le secteur et son alimentation est commandés par l'arduino via un relais.
+Les seules commandes permttant de le controler sont la mise en rotation et l'arret.
 
-![](CNCjs_Broche.png)
 [[CNCjs_Broche.png|Interface de commande moteur]]
+
+Pour régler la vitesse il utiliser la molette sur la broche.
+
+| Vitesse | rpm   |
+|---------|-------|
+| 1       | 10000 |
+| 2       | 12000 |
+| 3       | 17000 |
+
 ### Macros
 
 ## Initialisation
