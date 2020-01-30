@@ -36,6 +36,15 @@ Il faut utiliser une clés de 17 pour finir le serrage de la pince.
 
 ## Liste des outils du club
 
+* A121 8mmHX (4279 f1424537)
+* Astra HSSCo8 5mm 3dent
+* Astra HSSCo8 6mm 3dent
+* Fraise gangé par le PLA (finition?)
+* 2 tetes sphériques??
+* FCCD317 3.17/10/3.17
+* FC1DA3008 1dent 3/8/3.17
+* Pointes javelot j3.1001 10² 0.1mm X00PE21NX
+
 ## Connexion
 
 La CNC est contrôlés par une arduino uno équipés d'un CNC Shield et exécutant GRBL afin de transformer des instructions G-code en mouvements.
@@ -52,7 +61,7 @@ Il faut se connecter au réseau WIFI :
 
 Puis aller sur l'interface de CNCjs à l’adresse:
 
-http://<IP raspberry>:5080/#/workspace
+http://"IP raspberry":5080/#/workspace
 
 ## Initialisation
 
@@ -62,8 +71,17 @@ On peut charger le fichier G-code indiquant les actions à effectuer
 Une fois le fichier chargés, c'est le moment de déplacer la broche via l'interface de CNCjs pour la placer au niveau de l'origine d'usinage. Il faut biens penser à réduire le pas de déplacement quand on effectue des mouvement sur l'axe Z et mettre le moteur en marche pour ne pas abîmer la fraise si elle se retrouve trop proche de la pièce à usiner.
 Quand la broche est en position, on peut faire le zero de la position de travail.
 
+
+![interface](CNCjs_Broche.png)
+
 Pour faire de la gravure, il est aussi possible d'appliquer une correction de niveau.
 Il faut connecter le fil avec l'étiquette PCB à la pièce et se connecter en ssh à la raspberry afin de lancer un utilitaire.
+```
+pi@v1pi:~ $ cd cncjs-kt-ext/
+pi@v1pi:~/cncjs-kt-ext $ npm start
+
+```
+
 Il faut aller dans le dossier <hkljljlkjlk> et exécuter la commande ```npm start```
 Après cela on vas pouvoir exécuter la macro Autolevel qui vas utiliser la broche comme sonde sur la pièce.
 
