@@ -63,6 +63,15 @@ Puis aller sur l'interface de CNCjs à l’adresse:
 
 http://"IP raspberry":5080/#/workspace
 
+
+## L'interface de contrôle
+
+### Déplacement de la broche
+
+### Contrôle de la vitesse
+![](CNCjs_Broche.png)
+### Macros
+
 ## Initialisation
 
 Une fois les étapes précédentes effectués, on peut faire le homming afin que la CNC sache où se situe la broche.
@@ -72,7 +81,12 @@ Une fois le fichier chargés, c'est le moment de déplacer la broche via l'inter
 Quand la broche est en position, on peut faire le zero de la position de travail.
 
 
-![interface](CNCjs_Broche.png)
+## Démarrage
+
+## Remarques
+Si il y a un changement d'outils il faut refaire le zero de la position.
+
+## Correction de défaut de planéité pour les gravures
 
 Pour faire de la gravure, il est aussi possible d'appliquer une correction de niveau.
 Il faut connecter le fil avec l'étiquette PCB à la pièce et se connecter en ssh à la raspberry afin de lancer un utilitaire.
@@ -86,10 +100,3 @@ Il faut aller dans le dossier <hkljljlkjlk> et exécuter la commande ```npm star
 Après cela on vas pouvoir exécuter la macro Autolevel qui vas utiliser la broche comme sonde sur la pièce.
 
 La sonde utilise le fait que la broche soit reliés à la terre. Quand la broche vas se retrouver en contact avec la pièce on vas fermer un circuits reliés à l'arduino via un optocoupleur.
-
-
-## Démarrage
-
-## Remarques
-
-Si il y a un changement d'outils il faut refaire le zero de la position.
