@@ -120,3 +120,10 @@ Après cela on vas pouvoir exécuter la macro Autolevel qui vas utiliser la broc
 
 La sonde utilise le fait que la broche soit reliés à la terre. Quand la broche vas se retrouver en contact avec la pièce on vas fermer un circuits reliés à l'arduino via un optocoupleur.
 Il faut donc être sure de la connection entre le fil et la pièce.
+
+## Ressources externes pour l'usinage
+
+https://www.cncfraises.fr/cloud/ParametresDeCoupe_V1.1.pdf
+https://www.cncfraises.fr/content/19-fraisage-du-bois-fraise-carbure-cnc
+https://www.cncfraises.fr/content/22-choix-fraise-cnc-toutes-ses-caracteristiques
+https://forum.electricunicycle.org/topic/11205-milling-pcbs-with-cheap-chinese-desktop-cnc-router/
