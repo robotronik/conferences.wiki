@@ -123,7 +123,7 @@ Il faut donc être sure de la connection entre le fil et la pièce.
 
 ## Ressources externes pour l'usinage
 
-https://www.cncfraises.fr/cloud/ParametresDeCoupe_V1.1.pdf
-https://www.cncfraises.fr/content/19-fraisage-du-bois-fraise-carbure-cnc
-https://www.cncfraises.fr/content/22-choix-fraise-cnc-toutes-ses-caracteristiques
-https://forum.electricunicycle.org/topic/11205-milling-pcbs-with-cheap-chinese-desktop-cnc-router/
+* https://www.cncfraises.fr/cloud/ParametresDeCoupe_V1.1.pdf
+* https://www.cncfraises.fr/content/19-fraisage-du-bois-fraise-carbure-cnc
+* https://www.cncfraises.fr/content/22-choix-fraise-cnc-toutes-ses-caracteristiques
+* https://forum.electricunicycle.org/topic/11205-milling-pcbs-with-cheap-chinese-desktop-cnc-router/
